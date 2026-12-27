@@ -1,12 +1,6 @@
 # yap
 
-A web forum built for the CVWO winter assignment ("Gossip with Go").
-
-Author: Ryan Leong Jun Feng
-
-## Status
-
-Planning is done and the repository is set up. The application code is not written yet.
+A web forum for meaningful discussions.
 
 ## Planned stack
 
