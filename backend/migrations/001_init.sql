@@ -5,7 +5,7 @@ CREATE TABLE users (
     created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 
--- Creates a unique index on the username column (case-insensitive)
+-- If a username "ryan" already exists, "Ryan" will be rejected
 CREATE UNIQUE INDEX users_username_unique ON users
     (LOWER(username));
 
@@ -16,7 +16,7 @@ CREATE TABLE topics (
     created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 
--- Creates a unique index on the name column (case-insensitive)
+-- If a topic name "golang" already exists, "GoLang" will be rejected
 CREATE UNIQUE INDEX topics_name_unique ON topics
     (LOWER(name));
 
