@@ -5,6 +5,7 @@ CREATE TABLE users (
     created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 
+-- Creates a unique index on the username column (case-insensitive)
 CREATE UNIQUE INDEX users_username_unique ON users
     (LOWER(username));
 
@@ -15,6 +16,7 @@ CREATE TABLE topics (
     created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 
+-- Creates a unique index on the name column (case-insensitive)
 CREATE UNIQUE INDEX topics_name_unique ON topics
     (LOWER(name));
 
